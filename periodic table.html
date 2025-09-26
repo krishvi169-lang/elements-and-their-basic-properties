@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Periodic Table: Elements and their properties</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <h1>Periodic Table: Elements and their properties</h1>
+  
+  <input type="text" id="search" placeholder="Search element by name or symbol...">
+  
+  <div id="periodic-table">
+    <!-- Buttons will be generated dynamically by script.js -->
+  </div>
+
+  <!-- Popup Modal -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span id="close">&times;</span>
+      <h2 id="element-name"></h2>
+      <p><strong>Symbol:</strong> <span id="element-symbol"></span></p>
+      <p><strong>Atomic Number:</strong> <span id="element-number"></span></p>
+      <p><strong>Atomic Mass:</strong> <span id="element-mass"></span></p>
+      <p><strong>Group:</strong> <span id="element-group"></span></p>
+      <p><strong>Period:</strong> <span id="element-period"></span></p>
+      <p><strong>Category:</strong> <span id="element-category"></span></p>
+      <p><strong>Electronic Configuration:</strong> <span id="element-config"></span></p>
+      <p><strong>Melting Point (°C):</strong> <span id="element-melting"></span></p>
+      <p><strong>Boiling Point (°C):</strong> <span id="element-boiling"></span></p>
+      <p><strong>Density (g/cm³):</strong> <span id="element-density"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
